@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.jarak.myapplicationjarak">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyApplicationJarak">
+
+        <!-- Actividad PRINCIPAL (pantalla del botón Empezar) -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"> <!-- 👈 Aquí va -->
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Actividad del MENÚ (botones Aprender y Jugar) -->
+        <activity
+            android:name=".MenuActivity"
+            android:exported="true" /> <!-- 👈 Aquí también -->
+
+        <!-- Actividad del juego -->
+        <activity
+            android:name=".JuegoRompecabezas"
+            android:exported="true" />
+
+        <!-- Otras actividades del modo “Aprender” -->
+        <activity
+            android:name=".Numbers"
+            android:exported="false" />
+        <activity
+            android:name=".Colors"
+            android:exported="false" />
+        <activity
+            android:name=".Fruits"
+            android:exported="false" />
+        <activity
+            android:name=".Animals"
+            android:exported="false" />
+        <activity
+            android:name=".Aprende"
+            android:exported="false" />
+        <activity
+            android:name=".Home"
+            android:exported="false" />
+    </application>
+</manifest>
